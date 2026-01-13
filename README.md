@@ -4,4 +4,4 @@
 
  // MiniChallengeFiveToSeven - Endpoints
 
-// Person who Peer Reviewed your assignment
+// Person who Peer Reviewed your assignment: Nicolas Gonzaba- Code mostly looks good but the odd or even endpoint reads a blank input as 0.
